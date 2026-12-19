@@ -10,11 +10,12 @@
 ![대사](screenshots/03-dialogue.png)
 ![미니게임 선택](screenshots/04-minigame-select.png)
 ![미니게임 플레이](screenshots/05-minigame-play.png)
+![지도 말풍선](screenshots/07-map-label.png)
 
 ## 다운로드
 
-- [CrayonShinchanOraNoGokigen_KR_v1.0.2.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.2.xdelta)
-- [CrayonShinchanOraNoGokigen_KR_v1.0.2.ips](CrayonShinchanOraNoGokigen_KR_v1.0.2.ips)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.3.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.3.xdelta)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.3.ips](CrayonShinchanOraNoGokigen_KR_v1.0.3.ips)
 
 둘 중 하나만 적용하면 됩니다.
 
@@ -22,18 +23,18 @@
 
 - 원본 롬 크기: 262,144바이트 (MBC1, 256KB)
 - 원본 SHA-256: `371e5b20379c129d394055afc77473568346f1f4cd3fdd555e15c1bb9215e6b6`
-- 패치 적용 후 SHA-256: `242dd68115afc804bc4b8e271f758d98032eb296aaf2bb8dc9c1981566e7ce51`
+- 패치 적용 후 SHA-256: `c3c2cf0d045448040ff96b76bb91218ffddbbd31d92d8611df6fae65a1753832`
 
 | 패치 파일 | 크기 | SHA-256 |
 |---|---:|---|
-| CrayonShinchanOraNoGokigen_KR_v1.0.2.xdelta | 23,440 | `a4cedfc3baeb03b36ba8d49a794906783000534c2767589c14f91b0308290a4c` |
-| CrayonShinchanOraNoGokigen_KR_v1.0.2.ips | 35,588 | `1050e2475187710db9b3c6931342c2d7d276ca0a856cb2343a2775c85afb5123` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.3.xdelta | 24,110 | `395772b50a3c550c815686bcf6ad401bb5b4a73758b742e215cfc40d866fec40` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.3.ips | 37,151 | `0b404b12fe2c97b9680ca83108640b432a8bcd387438d11e7127985c1e804e4c` |
 
 두 패치 모두 원본에 적용해 복원본 해시가 위 패치 적용 후 해시와 일치함을 확인했습니다(왕복 검증 완료).
 
 ## 적용 방법
 
-- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.2.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
+- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.3.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
 - IPS: Flips, Lunar IPS 등 IPS 지원 도구로 원본 롬에 적용
 
 ## 실행 조건
@@ -47,6 +48,8 @@
 - 대사·메뉴·미니게임 설명 등 텍스트 669행 전수 번역·교정
 - 타이틀 로고 「짱구는 못말려」와 부제 「\~ 오라노 고키겐 콜렉션 \~」
 - 대사 벽지 패턴 「짱구는못말려」 반복으로 교체
+- 스토리 지도 말풍선: 미니게임 이름 라벨 10종과 「어때요?」 말풍선
+- 흉내내기놀이 세로 말풍선 감탄사
 - 미니게임 HUD: 스타트 안내, 남은 개수, 점수, 현재 순위, 구호(무궁화꽃 피었네), 시간/클리어/골인!/출구 등 그림 글자 포함
 
 ## 남은 일본어·영어와 이유
@@ -57,7 +60,7 @@
 
 ## 폰트·로고 출처
 
-- 한글 8x8 글리프는 **팀무풍(TEAM MUPUNG)**의 짱구는 못말려 1편부터 4편 한글패치에서 가져왔습니다. 네 편 모두 공식 발매가 아닌 팀무풍의 팬 한글패치이며, 글리프 비트맵이 바이트 단위로 동일함을 전수 대조로 확인했습니다. 실제 복사는 KS X 1001 2,350음절 전체 폰트를 가진 3편에서 했고, 사용 음절 557종 중 230종은 1편부터 4편 모두에, 114종은 3편에만 있는 글리프입니다.
+- 한글 8x8 글리프는 **팀무풍(TEAM MUPUNG)**의 짱구는 못말려 1편부터 4편 한글패치에서 가져왔습니다. 네 편 모두 공식 발매가 아닌 팀무풍의 팬 한글패치이며, 글리프 비트맵이 바이트 단위로 동일함을 전수 대조로 확인했습니다. 실제 복사는 KS X 1001 2,350음절 전체 폰트를 가진 3편에서 했고, 기존 사용 음절 557종 중 230종은 1편부터 4편 모두에, 114종은 3편에만 있는 글리프입니다. v1.0.3에서 지도 라벨(43종)과 세로 말풍선(40종)용 글리프도 같은 3편 폰트에서 가져왔습니다.
 - 팀무풍 짱구 시리즈 제작진: 팀장 무적풍화륜, 총괄 및 프로그래밍 히힛마스터, 번역 한마루·쿠조쿠조, 그래픽 피씨·쿠조쿠조, 워크툴 엔지니어 방구, 도움 명군.
   - 1편 나랑 흰둥이는 친구야 (2022.04.04 v1.0)
   - 2편 나랑 개구쟁이 놀이 하자 (2022.05.05 v1.0)
@@ -69,7 +72,7 @@
 
 ## 스크린샷
 
-`screenshots/` 폴더: 타이틀 로고, 타이틀 메뉴, 대사, 미니게임 선택, 미니게임 플레이, 패스워드.
+`screenshots/` 폴더: 타이틀 로고, 타이틀 메뉴, 대사, 미니게임 선택, 미니게임 플레이, 패스워드, 지도 말풍선, 어때요 말풍선, 흉내내기 세로 말풍선.
 
 ## 패스워드 가나-한글 대응표
 
@@ -128,6 +131,8 @@
   서로 바꿔 입력할 때는 위 대응표를 쓰면 됩니다.
 
 ## 변경 이력
+
+- v1.0.3: 스토리 지도 말풍선 미니게임 이름 라벨 10종(하이레그찾기·먹이찾기놀이 등)과 「어때요?」 말풍선 한글화, 흉내내기놀이 세로 말풍선 감탄사 깨짐 수정.
 
 - v1.0.2: 패스워드 입력 칸 한글화(원본 패스워드도 대응표로 변환해 입력 가능), 패스워드 목록 추가.
 - v1.0.1: 미니게임 선택 화면 글자 간격·상자 넘침 수정, 배경 벽지 패턴 교체.
