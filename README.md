@@ -14,8 +14,8 @@
 
 ## 다운로드
 
-- [CrayonShinchanOraNoGokigen_KR_v1.0.3.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.3.xdelta)
-- [CrayonShinchanOraNoGokigen_KR_v1.0.3.ips](CrayonShinchanOraNoGokigen_KR_v1.0.3.ips)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.4.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.4.xdelta)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.4.ips](CrayonShinchanOraNoGokigen_KR_v1.0.4.ips)
 
 둘 중 하나만 적용하면 됩니다.
 
@@ -23,18 +23,18 @@
 
 - 원본 롬 크기: 262,144바이트 (MBC1, 256KB)
 - 원본 SHA-256: `371e5b20379c129d394055afc77473568346f1f4cd3fdd555e15c1bb9215e6b6`
-- 패치 적용 후 SHA-256: `c3c2cf0d045448040ff96b76bb91218ffddbbd31d92d8611df6fae65a1753832`
+- 패치 적용 후 SHA-256: `c8fe81b50501d2202651614bd453d63b6b41e8a4eb15db8a993c54295a78ffa4`
 
 | 패치 파일 | 크기 | SHA-256 |
 |---|---:|---|
-| CrayonShinchanOraNoGokigen_KR_v1.0.3.xdelta | 24,110 | `395772b50a3c550c815686bcf6ad401bb5b4a73758b742e215cfc40d866fec40` |
-| CrayonShinchanOraNoGokigen_KR_v1.0.3.ips | 37,151 | `0b404b12fe2c97b9680ca83108640b432a8bcd387438d11e7127985c1e804e4c` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.4.xdelta | 24,133 | `275b7c1308519abe3a43f10dba04f1fca4ae71ab67a23091b4e1146a90611366` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.4.ips | 37,169 | `c5ac17d4145fe9d70fe0803f5c79afd91fe7e9712bd0d118ad5219318b4d7edd` |
 
 두 패치 모두 원본에 적용해 복원본 해시가 위 패치 적용 후 해시와 일치함을 확인했습니다(왕복 검증 완료).
 
 ## 적용 방법
 
-- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.3.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
+- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.4.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
 - IPS: Flips, Lunar IPS 등 IPS 지원 도구로 원본 롬에 적용
 
 ## 실행 조건
@@ -72,7 +72,7 @@
 
 ## 스크린샷
 
-`screenshots/` 폴더: 타이틀 로고, 타이틀 메뉴, 대사, 미니게임 선택, 미니게임 플레이, 패스워드, 지도 말풍선, 어때요 말풍선, 흉내내기 세로 말풍선.
+`screenshots/` 폴더: 타이틀 로고, 타이틀 메뉴, 대사, 미니게임 선택, 미니게임 플레이, 패스워드, 지도 말풍선, 어때요 말풍선, 흉내내기 세로 말풍선, 미니게임 시작/재도전 프롬프트.
 
 ## 패스워드 가나-한글 대응표
 
@@ -131,6 +131,8 @@
   서로 바꿔 입력할 때는 위 대응표를 쓰면 됩니다.
 
 ## 변경 이력
+
+- v1.0.4: 미니게임 시작 프롬프트 「한 번 더 해?」와 종료 후 재도전 프롬프트 「할래?」에서 음절이 빠지던 문제 수정. 글리프 업로드가 VBlank를 넘겨 타일맵 복사가 화면 표시 중에 일어나던 것이 원인으로, 업로드를 나눠 VBlank 안에서 끝나게 했습니다.
 
 - v1.0.3: 스토리 지도 말풍선 미니게임 이름 라벨 10종(하이레그찾기·먹이찾기놀이 등)과 「어때요?」 말풍선 한글화, 흉내내기놀이 세로 말풍선 감탄사 깨짐 수정.
 
