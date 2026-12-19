@@ -13,8 +13,8 @@
 
 ## 다운로드
 
-- [CrayonShinchanOraNoGokigen_KR_v1.0.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.xdelta)
-- [CrayonShinchanOraNoGokigen_KR_v1.0.ips](CrayonShinchanOraNoGokigen_KR_v1.0.ips)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.1.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.1.xdelta)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.1.ips](CrayonShinchanOraNoGokigen_KR_v1.0.1.ips)
 
 둘 중 하나만 적용하면 됩니다.
 
@@ -22,18 +22,18 @@
 
 - 원본 롬 크기: 262,144바이트 (MBC1, 256KB)
 - 원본 SHA-256: `371e5b20379c129d394055afc77473568346f1f4cd3fdd555e15c1bb9215e6b6`
-- 패치 적용 후 SHA-256: `8544c9e08a7b4de8b17ee45d41e853c6f47466f056615b45916df0f6956920fc`
+- 패치 적용 후 SHA-256: `08d3a2a1255ab70be74b20ace3ad9388a22e6417b7d9a7507c6548dc6b46d3c9`
 
 | 패치 파일 | 크기 | SHA-256 |
 |---|---:|---|
-| CrayonShinchanOraNoGokigen_KR_v1.0.xdelta | 23,187 | `6a5d32c83e632cb3aecd143c4151dd3a5fe6cdf220bc9f1acc0bf495af2699a7` |
-| CrayonShinchanOraNoGokigen_KR_v1.0.ips | 34,890 | `d50ca4f0ec026aaa96ff5ec1ef1c9d348b6a4fd3903e77c168c62add653234ab` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.1.xdelta | 23,147 | `44c1c30cfa3199333daca7c0cfd3b5ee6651e2b9c9489a10e55165f158a69c78` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.1.ips | 34,778 | `d189f866f719334aba6933f81f0d2abb36f54a264a507c77f9e8df04d31fe2c5` |
 
 두 패치 모두 원본에 적용해 복원본 해시가 위 패치 적용 후 해시와 일치함을 확인했습니다(왕복 검증 완료).
 
 ## 적용 방법
 
-- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
+- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.1.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
 - IPS: Flips, Lunar IPS 등 IPS 지원 도구로 원본 롬에 적용
 
 ## 실행 조건
@@ -64,3 +64,8 @@
 ## 스크린샷
 
 `screenshots/` 폴더: 타이틀 로고, 타이틀 메뉴, 대사, 미니게임 선택, 미니게임 플레이, 패스워드.
+
+## 변경 이력
+
+- v1.0.1: 미니게임 선택 화면 글자 간격·상자 넘침 수정, 배경 벽지 패턴 교체.
+- v1.0: 첫 공개.
