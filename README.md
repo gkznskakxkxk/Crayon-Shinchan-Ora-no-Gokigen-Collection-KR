@@ -14,8 +14,8 @@
 
 ## 다운로드
 
-- [CrayonShinchanOraNoGokigen_KR_v1.0.4.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.4.xdelta)
-- [CrayonShinchanOraNoGokigen_KR_v1.0.4.ips](CrayonShinchanOraNoGokigen_KR_v1.0.4.ips)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.6.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.6.xdelta)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.6.ips](CrayonShinchanOraNoGokigen_KR_v1.0.6.ips)
 
 둘 중 하나만 적용하면 됩니다.
 
@@ -23,18 +23,18 @@
 
 - 원본 롬 크기: 262,144바이트 (MBC1, 256KB)
 - 원본 SHA-256: `371e5b20379c129d394055afc77473568346f1f4cd3fdd555e15c1bb9215e6b6`
-- 패치 적용 후 SHA-256: `c8fe81b50501d2202651614bd453d63b6b41e8a4eb15db8a993c54295a78ffa4`
+- 패치 적용 후 SHA-256: `5bdf5da50556e300f1f4b1feec8a8beb5e82fb9de2d80b901b3a2a7655c8b025`
 
 | 패치 파일 | 크기 | SHA-256 |
 |---|---:|---|
-| CrayonShinchanOraNoGokigen_KR_v1.0.4.xdelta | 24,133 | `275b7c1308519abe3a43f10dba04f1fca4ae71ab67a23091b4e1146a90611366` |
-| CrayonShinchanOraNoGokigen_KR_v1.0.4.ips | 37,169 | `c5ac17d4145fe9d70fe0803f5c79afd91fe7e9712bd0d118ad5219318b4d7edd` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.6.xdelta | 24,394 | `b78fd318d2ffd13bd09e1271d403b0b0ba5df121a134fd99f65cc42ddb866108` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.6.ips | 39,080 | `2e24f356eaac3729ff3ffef9ca1573d628624226dc48e0c3b15cd5c6ca4326c3` |
 
 두 패치 모두 원본에 적용해 복원본 해시가 위 패치 적용 후 해시와 일치함을 확인했습니다(왕복 검증 완료).
 
 ## 적용 방법
 
-- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.4.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
+- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.6.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
 - IPS: Flips, Lunar IPS 등 IPS 지원 도구로 원본 롬에 적용
 
 ## 실행 조건
@@ -50,12 +50,12 @@
 - 대사 벽지 패턴 「짱구는못말려」 반복으로 교체
 - 스토리 지도 말풍선: 미니게임 이름 라벨 10종과 「어때요?」 말풍선
 - 흉내내기놀이 세로 말풍선 감탄사
+- 미니게임 감탄사 말풍선(축구·서점정리 등), 세발자전거 시작 신호 「준비/출발!」, 체육대회 「연타!」 말풍선
 - 미니게임 HUD: 스타트 안내, 남은 개수, 점수, 현재 순위, 구호(무궁화꽃 피었네), 시간/클리어/골인!/출구 등 그림 글자 포함
 
 ## 남은 일본어·영어와 이유
 
 - **저작권 표기**: 고유명사라 원본 유지.
-- 세발자전거 미니게임의 PUSH START 영문 타일과 시작 신호 큰 가나: 위치를 찾지 못해 원본 유지.
 - 결과/승패/결승 화면과 엔딩/크레딧 화면은 도달하지 못해 확인하지 못했습니다.
 
 ## 폰트·로고 출처
@@ -132,6 +132,8 @@
 
 ## 변경 이력
 
+- v1.0.6: 남은 문제 전부 수정. 감탄사 말풍선이 장면마다 다른 폰트를 쓰는 탓에 축구·서점정리 등에서 가타카나로 보이던 문제(세 폰트 공통 코드로 재인코딩), 체육대회 「PUSH!」를 「연타!」로, 세발자전거 시작 신호 「ヨーイ/ドン!」을 「준비/출발!」로 교체, 패스워드 헤더 위에 남던 탁점 잔상 제거.
+- v1.0.5: 처음부터 플레이 검수에서 찾은 문제 수정. 패스워드 틀렸을 때 문구(아・니・야・!)와 성공 문구, 세발자전거 「현재순위」 표시, 먹이찾기 클리어 바에 「줘요!」가 남던 문제.
 - v1.0.4: 미니게임 시작 프롬프트 「한 번 더 해?」와 종료 후 재도전 프롬프트 「할래?」에서 음절이 빠지던 문제 수정. 글리프 업로드가 VBlank를 넘겨 타일맵 복사가 화면 표시 중에 일어나던 것이 원인으로, 업로드를 나눠 VBlank 안에서 끝나게 했습니다.
 
 - v1.0.3: 스토리 지도 말풍선 미니게임 이름 라벨 10종(하이레그찾기·먹이찾기놀이 등)과 「어때요?」 말풍선 한글화, 흉내내기놀이 세로 말풍선 감탄사 깨짐 수정.
