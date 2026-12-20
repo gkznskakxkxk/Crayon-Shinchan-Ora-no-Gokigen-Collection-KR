@@ -14,8 +14,8 @@
 
 ## 다운로드
 
-- [CrayonShinchanOraNoGokigen_KR_v1.0.9.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.9.xdelta)
-- [CrayonShinchanOraNoGokigen_KR_v1.0.9.ips](CrayonShinchanOraNoGokigen_KR_v1.0.9.ips)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.10.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.10.xdelta)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.10.ips](CrayonShinchanOraNoGokigen_KR_v1.0.10.ips)
 
 둘 중 하나만 적용하면 됩니다.
 
@@ -23,18 +23,18 @@
 
 - 원본 롬 크기: 262,144바이트 (MBC1, 256KB)
 - 원본 SHA-256: `371e5b20379c129d394055afc77473568346f1f4cd3fdd555e15c1bb9215e6b6`
-- 패치 적용 후 SHA-256: `9dd271cc3cfcff0d60d5cc2f03e220bac4a3011b223a08ba6b3500aaaab1a0e5`
+- 패치 적용 후 SHA-256: `00afe21ff1b35244780094d83eb588335911f4ddeab080dd8c55ea0ca050dc03`
 
 | 패치 파일 | 크기 | SHA-256 |
 |---|---:|---|
-| CrayonShinchanOraNoGokigen_KR_v1.0.9.xdelta | 24,719 | `7015e9d07d650629b768298c1146b425af64a127eb5919d9cd1e9e736499b13a` |
-| CrayonShinchanOraNoGokigen_KR_v1.0.9.ips | 40,612 | `06e2bda8d4e5c27f6ad2609e37eac0f0599c163640fba39d1d5888e49993da70` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.10.xdelta | 24,745 | `bbae1fcd30830fdd8b6297460555a2346c36fed402b00ae830185c3f3b6f3f92` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.10.ips | 40,628 | `ff560d66abe56844fbf9ece1bc3eeb0e6970799ac7f18e411de1b3a1dd54378e` |
 
 두 패치 모두 원본에 적용해 복원본 해시가 위 패치 적용 후 해시와 일치함을 확인했습니다(왕복 검증 완료).
 
 ## 적용 방법
 
-- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.9.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
+- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.10.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
 - IPS: Flips, Lunar IPS 등 IPS 지원 도구로 원본 롬에 적용
 
 ## 실행 조건
@@ -132,6 +132,8 @@
 
 ## 변경 이력
 
+- v1.0.10: v1.0.9 실기기 신고 수정. 미니게임 처음 진입 프롬프트가 「한 번 더 해?」, 종료 후가 「할래?」로 뒤바뀌어 있던 문제(문자열 오프셋이 8바이트 어긋나 코드까지 덮고 있었음)를 바로잡아 처음은 「해볼래?」, 종료 후는 「한 번 더 해?」가 나오게 했습니다. 흉내내기놀이 세로 말풍선이 빈 채로 뜨던 문제(v1.0.9 수정 때 예약 글리프 재업로드 점프가 1바이트 어긋남)도 고쳤고, 프롬프트 커서가 「네」에 닿던 것을 선택지를 한 칸 옮겨 띄웠으며, 흉·한·할 글리프 가장자리를 1픽셀씩 얇게 다듬었습니다.
+
 - v1.0.9: v1.0.8 실기기 영상 신고 수정. 스토리 지도에서 위쪽 호스트에 접근하면 빈 말풍선이 뜨고 타이틀로 리셋되던 문제를 고쳤습니다. 지도 라벨 문자열 변환이 VBlank를 기다리는 동안 인터럽트 핸들러가 같은 라벨 표시를 중첩 실행해 스택이 무너지던 것이 원인으로, 변환 재진입 가드와 라벨 변환 시 헤더 업로드 생략으로 막았습니다.
 
 
@@ -141,7 +143,7 @@
 
 - v1.0.6: 남은 문제 전부 수정. 감탄사 말풍선이 장면마다 다른 폰트를 쓰는 탓에 축구·서점정리 등에서 가타카나로 보이던 문제(세 폰트 공통 코드로 재인코딩), 체육대회 「PUSH!」를 「연타!」로, 세발자전거 시작 신호 「ヨーイ/ドン!」을 「준비/출발!」로 교체, 패스워드 헤더 위에 남던 탁점 잔상 제거.
 - v1.0.5: 처음부터 플레이 검수에서 찾은 문제 수정. 패스워드 틀렸을 때 문구(아・니・야・!)와 성공 문구, 세발자전거 「현재순위」 표시, 먹이찾기 클리어 바에 「줘요!」가 남던 문제.
-- v1.0.4: 미니게임 시작 프롬프트 「한 번 더 해?」와 종료 후 재도전 프롬프트 「할래?」에서 음절이 빠지던 문제 수정. 글리프 업로드가 VBlank를 넘겨 타일맵 복사가 화면 표시 중에 일어나던 것이 원인으로, 업로드를 나눠 VBlank 안에서 끝나게 했습니다.
+- v1.0.4: 미니게임 프롬프트에서 음절이 빠지던 문제 수정. 글리프 업로드가 VBlank를 넘겨 타일맵 복사가 화면 표시 중에 일어나던 것이 원인으로, 업로드를 나눠 VBlank 안에서 끝나게 했습니다.
 
 - v1.0.3: 스토리 지도 말풍선 미니게임 이름 라벨 10종(하이레그찾기·먹이찾기놀이 등)과 「어때요?」 말풍선 한글화, 흉내내기놀이 세로 말풍선 감탄사 깨짐 수정.
 
