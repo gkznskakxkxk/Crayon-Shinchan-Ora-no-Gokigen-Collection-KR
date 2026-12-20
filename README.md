@@ -14,8 +14,8 @@
 
 ## 다운로드
 
-- [CrayonShinchanOraNoGokigen_KR_v1.0.8.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.8.xdelta)
-- [CrayonShinchanOraNoGokigen_KR_v1.0.8.ips](CrayonShinchanOraNoGokigen_KR_v1.0.8.ips)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.9.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.9.xdelta)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.9.ips](CrayonShinchanOraNoGokigen_KR_v1.0.9.ips)
 
 둘 중 하나만 적용하면 됩니다.
 
@@ -23,18 +23,18 @@
 
 - 원본 롬 크기: 262,144바이트 (MBC1, 256KB)
 - 원본 SHA-256: `371e5b20379c129d394055afc77473568346f1f4cd3fdd555e15c1bb9215e6b6`
-- 패치 적용 후 SHA-256: `25eaa192474529a110fb7c20b99a0a26e5c1612a00e8b2a0ce24c80f5af43451`
+- 패치 적용 후 SHA-256: `9dd271cc3cfcff0d60d5cc2f03e220bac4a3011b223a08ba6b3500aaaab1a0e5`
 
 | 패치 파일 | 크기 | SHA-256 |
 |---|---:|---|
-| CrayonShinchanOraNoGokigen_KR_v1.0.8.xdelta | 24,625 | `68e04173e350ef4b43e11e9422306d24d4f786cb9e0ca594576c1de9466b1c31` |
-| CrayonShinchanOraNoGokigen_KR_v1.0.8.ips | 40,519 | `53ffe8e575c318201cf5075f2d6384a22c12038a7e37e4726bff55d6b14315d1` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.9.xdelta | 24,719 | `7015e9d07d650629b768298c1146b425af64a127eb5919d9cd1e9e736499b13a` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.9.ips | 40,612 | `06e2bda8d4e5c27f6ad2609e37eac0f0599c163640fba39d1d5888e49993da70` |
 
 두 패치 모두 원본에 적용해 복원본 해시가 위 패치 적용 후 해시와 일치함을 확인했습니다(왕복 검증 완료).
 
 ## 적용 방법
 
-- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.8.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
+- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.9.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
 - IPS: Flips, Lunar IPS 등 IPS 지원 도구로 원본 롬에 적용
 
 ## 실행 조건
@@ -131,6 +131,9 @@
   서로 바꿔 입력할 때는 위 대응표를 쓰면 됩니다.
 
 ## 변경 이력
+
+- v1.0.9: v1.0.8 실기기 영상 신고 수정. 스토리 지도에서 위쪽 호스트에 접근하면 빈 말풍선이 뜨고 타이틀로 리셋되던 문제를 고쳤습니다. 지도 라벨 문자열 변환이 VBlank를 기다리는 동안 인터럽트 핸들러가 같은 라벨 표시를 중첩 실행해 스택이 무너지던 것이 원인으로, 변환 재진입 가드와 라벨 변환 시 헤더 업로드 생략으로 막았습니다.
+
 
 - v1.0.8: v1.0.7 실기기 신고 수정. 흉내내기놀이 세로 말풍선이 「아묻아/몰-?」로 깨지던 문제(메뉴 헤더 글리프 업로드가 말풍선 예약 글리프를 덮어씀)와, 대사 글자가 많아지면 게임이 멈추던 문제(캐시 슬롯 계산 패치가 STOP 명령으로 잘못 들어가 있었음)를 고쳤습니다.
 
