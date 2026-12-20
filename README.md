@@ -14,8 +14,8 @@
 
 ## 다운로드
 
-- [CrayonShinchanOraNoGokigen_KR_v1.0.6.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.6.xdelta)
-- [CrayonShinchanOraNoGokigen_KR_v1.0.6.ips](CrayonShinchanOraNoGokigen_KR_v1.0.6.ips)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.8.xdelta](CrayonShinchanOraNoGokigen_KR_v1.0.8.xdelta)
+- [CrayonShinchanOraNoGokigen_KR_v1.0.8.ips](CrayonShinchanOraNoGokigen_KR_v1.0.8.ips)
 
 둘 중 하나만 적용하면 됩니다.
 
@@ -23,18 +23,18 @@
 
 - 원본 롬 크기: 262,144바이트 (MBC1, 256KB)
 - 원본 SHA-256: `371e5b20379c129d394055afc77473568346f1f4cd3fdd555e15c1bb9215e6b6`
-- 패치 적용 후 SHA-256: `5bdf5da50556e300f1f4b1feec8a8beb5e82fb9de2d80b901b3a2a7655c8b025`
+- 패치 적용 후 SHA-256: `25eaa192474529a110fb7c20b99a0a26e5c1612a00e8b2a0ce24c80f5af43451`
 
 | 패치 파일 | 크기 | SHA-256 |
 |---|---:|---|
-| CrayonShinchanOraNoGokigen_KR_v1.0.6.xdelta | 24,394 | `b78fd318d2ffd13bd09e1271d403b0b0ba5df121a134fd99f65cc42ddb866108` |
-| CrayonShinchanOraNoGokigen_KR_v1.0.6.ips | 39,080 | `2e24f356eaac3729ff3ffef9ca1573d628624226dc48e0c3b15cd5c6ca4326c3` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.8.xdelta | 24,625 | `68e04173e350ef4b43e11e9422306d24d4f786cb9e0ca594576c1de9466b1c31` |
+| CrayonShinchanOraNoGokigen_KR_v1.0.8.ips | 40,519 | `53ffe8e575c318201cf5075f2d6384a22c12038a7e37e4726bff55d6b14315d1` |
 
 두 패치 모두 원본에 적용해 복원본 해시가 위 패치 적용 후 해시와 일치함을 확인했습니다(왕복 검증 완료).
 
 ## 적용 방법
 
-- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.6.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
+- xdelta: `xdelta3 -d -s 원본.gb CrayonShinchanOraNoGokigen_KR_v1.0.8.xdelta 결과.gb` (또는 RomPatcher.js 등 xdelta 지원 도구)
 - IPS: Flips, Lunar IPS 등 IPS 지원 도구로 원본 롬에 적용
 
 ## 실행 조건
@@ -131,6 +131,10 @@
   서로 바꿔 입력할 때는 위 대응표를 쓰면 됩니다.
 
 ## 변경 이력
+
+- v1.0.8: v1.0.7 실기기 신고 수정. 흉내내기놀이 세로 말풍선이 「아묻아/몰-?」로 깨지던 문제(메뉴 헤더 글리프 업로드가 말풍선 예약 글리프를 덮어씀)와, 대사 글자가 많아지면 게임이 멈추던 문제(캐시 슬롯 계산 패치가 STOP 명령으로 잘못 들어가 있었음)를 고쳤습니다.
+
+- v1.0.7: 실기기에서 흉내내기놀이 세로 말풍선과 「쓱싹쓱싹청소」 이름이 깨져 보이던 문제 수정. 대사 글리프 캐시가 말풍선·감탄사 글리프 타일을 덮어쓰던 것이 원인으로, 캐시 슬롯을 제한하고 말풍선 음절을 예약 코드로 옮겼습니다. 글리프 업로드 오프셋 계산 오류(쓱싹이 찌짚으로 보이던 원인)도 함께 고쳤고, 지도 라벨을 캐시 경유 문자열로 바꿨습니다. 감탄사 일부는 짧게 줄였습니다(신경안써→괜찮아 등).
 
 - v1.0.6: 남은 문제 전부 수정. 감탄사 말풍선이 장면마다 다른 폰트를 쓰는 탓에 축구·서점정리 등에서 가타카나로 보이던 문제(세 폰트 공통 코드로 재인코딩), 체육대회 「PUSH!」를 「연타!」로, 세발자전거 시작 신호 「ヨーイ/ドン!」을 「준비/출발!」로 교체, 패스워드 헤더 위에 남던 탁점 잔상 제거.
 - v1.0.5: 처음부터 플레이 검수에서 찾은 문제 수정. 패스워드 틀렸을 때 문구(아・니・야・!)와 성공 문구, 세발자전거 「현재순위」 표시, 먹이찾기 클리어 바에 「줘요!」가 남던 문제.
